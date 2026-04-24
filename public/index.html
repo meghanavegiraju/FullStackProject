@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Stack Auth Website</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header>
+        <h1>Full Stack Auth Website</h1>
+        <p>Signup, login, and access protected content.</p>
+      </header>
+
+      <main>
+        <section class="card" id="auth-card">
+          <div class="tabs">
+            <button id="login-tab" class="active">Login</button>
+            <button id="signup-tab">Signup</button>
+          </div>
+
+          <form id="login-form" class="auth-form">
+            <label>Email <input type="email" id="login-email" required /></label>
+            <label>Password <input type="password" id="login-password" required /></label>
+            <button type="submit">Login</button>
+          </form>
+
+          <form id="signup-form" class="auth-form hidden">
+            <label>Name <input type="text" id="signup-name" required /></label>
+            <label>Email <input type="email" id="signup-email" required /></label>
+            <label>Password <input type="password" id="signup-password" required /></label>
+            <button type="submit">Signup</button>
+          </form>
+
+          <div id="message" class="message"></div>
+        </section>
+
+        <section class="card hidden" id="profile-card">
+          <h2>Your Profile</h2>
+          <div id="profile-info"></div>
+          <button id="fetch-secret">Fetch Protected Content</button>
+          <button id="logout">Logout</button>
+          <div id="secret-result" class="message"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
